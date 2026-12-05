@@ -9,7 +9,7 @@ public:
             }else{
                 char ch = s[i];
                 char top = st.top();
-                if(ch=='a'&&top=='z' || ch=='z'&&top=='a') st.pop();
+                if(ch=='a'&&top=='z' || ch=='z'&&top=='a') st.pop(); // edge case
                 else if(abs(ch-top)==1) st.pop();
                 else st.push(s[i]);
             }
